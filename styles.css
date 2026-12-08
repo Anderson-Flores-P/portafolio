@@ -392,7 +392,8 @@ p, h1, h2, h3, li, span, a, button, div, section, article, header, footer, main,
 
 /* ---------- Hero ---------- */
 .hero {
-  padding: calc(var(--header-h) + 80px) 0 72px;
+  padding-top: calc(var(--header-h) + 80px);
+  padding-bottom: 72px;
   position: relative;
 }
 
@@ -691,7 +692,7 @@ p, h1, h2, h3, li, span, a, button, div, section, article, header, footer, main,
 .chip.cert-tag { background: var(--success-dim, var(--accent-dim)); color: var(--success); border-color: transparent; }
 
 /* ---------- Capabilities Strip ---------- */
-.strip { padding: 1.5rem 0 0; }
+.strip { padding: 1.5rem var(--container-pad) 0; }
 .strip-inner {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -736,7 +737,7 @@ p, h1, h2, h3, li, span, a, button, div, section, article, header, footer, main,
 .strip-item span { font-size: 0.75rem; color: var(--text-muted); line-height: 1.4; }
 
 /* ---------- Sections ---------- */
-.section { padding: 6rem 0 2rem; max-width: 100%; }
+.section { padding-top: 6rem; padding-bottom: 2rem; max-width: 100%; }
 .section-header { margin-bottom: 3rem; }
 
 .section-kicker {
@@ -1202,7 +1203,8 @@ main { max-width: 100%; }
   display: grid;
   grid-template-columns: 1.5fr 1fr 1.2fr;
   gap: 2.5rem;
-  padding: 3rem 0 2rem;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
 }
 .footer-brand .logo { margin-bottom: 0.75rem; }
 .footer-brand p { color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1.25rem; max-width: 32ch; line-height: 1.65; }
@@ -1229,7 +1231,8 @@ main { max-width: 100%; }
   align-items: center;
   gap: 1rem;
   flex-wrap: wrap;
-  padding: 1.25rem 0;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
   border-top: 1px solid var(--border);
   font-size: 0.8125rem;
   color: var(--text-muted);
@@ -1420,6 +1423,7 @@ main { max-width: 100%; }
   .hero-ctas { justify-content: center; }
   .hero-socials { justify-content: center; }
   .hero-meta { justify-content: center; }
+  .footer-brand .hero-socials { justify-content: flex-start; }
 
   .projects-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
@@ -1434,10 +1438,11 @@ main { max-width: 100%; }
   .timeline { padding-left: 1.25rem; }
   .timeline::before { left: 4px; }
   .tl-dot { left: calc(-1.25rem + 4px); }
+}
 
 @media (max-width: 640px) {
   :root { --container-pad: 20px; }
-  .section { padding: 4.5rem 0 1.5rem; }
+  .section { padding-top: 4.5rem; padding-bottom: 1.5rem; }
   .hero { padding-top: calc(var(--header-h) + 48px); }
   .hero-title { font-size: clamp(2rem, 7vw, 3rem); }
   .hero-desc { font-size: 0.95rem; }
